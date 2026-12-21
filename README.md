@@ -196,4 +196,4 @@ O status geral é definido pela pior condição atingida:
 * **Não faça commit de `.env` nem de tokens do GitHub.**
 * **Use sempre token Fine-grained**, restrito a um único repositório e apenas com `Contents: Read-only`.
 * **Mantenha o repositório privado** enquanto `data/resumo.json` contiver suas informações financeiras.
-* Ao identificar lançamentos em `a_revisar` que pertencem a alguma categoria recorrente, adicione a palavra-chave no `config/regras.json` e execute novamente o workflow para recalcular as tags.
+* Ao identificar lançamentos em `a_revisar` que pertencem a alguma categoria recorrente, adicione a palavra-chave no `config/regras.json` e execute novamente o workflow para recalcular as tags. 
