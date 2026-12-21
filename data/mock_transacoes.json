@@ -1,0 +1,194 @@
+{
+  "contas": [
+    {
+      "id": "acc_bb",
+      "banco": "Banco do Brasil",
+      "tipo": "BANK",
+      "subtipo": "CHECKING_ACCOUNT",
+      "saldo": 250.00,
+      "limite_total": 0.0,
+      "limite_disponivel": 0.0
+    },
+    {
+      "id": "acc_caixa",
+      "banco": "Caixa Econômica",
+      "tipo": "BANK",
+      "subtipo": "SAVINGS_ACCOUNT",
+      "saldo": 50.00,
+      "limite_total": 0.0,
+      "limite_disponivel": 0.0
+    },
+    {
+      "id": "acc_picpay",
+      "banco": "PicPay",
+      "tipo": "CREDIT",
+      "subtipo": "CREDIT_CARD",
+      "saldo": -780.40,
+      "limite_total": 1500.00,
+      "limite_disponivel": 719.60,
+      "fatura_atual": 780.40,
+      "vencimento_fatura": "2027-01-10"
+    },
+    {
+      "id": "acc_neon",
+      "banco": "Neon",
+      "tipo": "CREDIT",
+      "subtipo": "CREDIT_CARD",
+      "saldo": -300.00,
+      "limite_total": 1000.00,
+      "limite_disponivel": 700.00,
+      "fatura_atual": 300.00,
+      "vencimento_fatura": "2027-01-15"
+    },
+    {
+      "id": "acc_mp",
+      "banco": "Mercado Pago",
+      "tipo": "CREDIT",
+      "subtipo": "CREDIT_CARD",
+      "saldo": -189.90,
+      "limite_total": 800.00,
+      "limite_disponivel": 610.10,
+      "fatura_atual": 189.90,
+      "vencimento_fatura": "2027-01-12"
+    },
+    {
+      "id": "acc_santander",
+      "banco": "Santander",
+      "tipo": "CREDIT",
+      "subtipo": "CREDIT_CARD",
+      "saldo": -2500.00,
+      "limite_total": 3000.00,
+      "limite_disponivel": 500.00,
+      "fatura_atual": 2500.00,
+      "vencimento_fatura": "2027-01-08"
+    }
+  ],
+  "transacoes": [
+    {
+      "id": "tx_01",
+      "conta_id": "acc_bb",
+      "banco": "Banco do Brasil",
+      "data": "2026-12-05",
+      "descricao": "CREDITO ESTAGIO UFVJM",
+      "valor": 1100.00,
+      "categoria_pluggy": "Salary"
+    },
+    {
+      "id": "tx_02",
+      "conta_id": "acc_caixa",
+      "banco": "Caixa Econômica",
+      "data": "2026-12-06",
+      "descricao": "AUXILIO ESTUDANTIL PROAAE",
+      "valor": 400.00,
+      "categoria_pluggy": "Income"
+    },
+    {
+      "id": "tx_03",
+      "conta_id": "acc_bb",
+      "banco": "Banco do Brasil",
+      "data": "2026-12-07",
+      "descricao": "PIX ENVIADO DANIEL RODRIGUES",
+      "valor": -850.00,
+      "categoria_pluggy": "Transfer"
+    },
+    {
+      "id": "tx_04",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-08",
+      "descricao": "PG *ACADEMIA FIT",
+      "valor": -99.90,
+      "categoria_pluggy": "Health"
+    },
+    {
+      "id": "tx_05",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-09",
+      "descricao": "SUPERMERCADO CENTRAL",
+      "valor": -245.50,
+      "categoria_pluggy": "Groceries"
+    },
+    {
+      "id": "tx_06",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-10",
+      "descricao": "DISTRIBUIDORA DE GAS",
+      "valor": -115.00,
+      "categoria_pluggy": "Utilities"
+    },
+    {
+      "id": "tx_07",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-12",
+      "descricao": "IFOOD *BURGER",
+      "valor": -68.00,
+      "categoria_pluggy": "Food"
+    },
+    {
+      "id": "tx_08",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-14",
+      "descricao": "UBER *TRIP",
+      "valor": -32.00,
+      "categoria_pluggy": "Transport"
+    },
+    {
+      "id": "tx_09",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-15",
+      "descricao": "SPOTIFY",
+      "valor": -21.90,
+      "categoria_pluggy": "Entertainment"
+    },
+    {
+      "id": "tx_10",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-16",
+      "descricao": "LOJA DESCONHECIDA LTDA",
+      "valor": -75.00,
+      "categoria_pluggy": "Other"
+    },
+    {
+      "id": "tx_11",
+      "conta_id": "acc_picpay",
+      "banco": "PicPay",
+      "data": "2026-12-17",
+      "descricao": "PAGAMENTO DE FATURA PICPAY",
+      "valor": -500.00,
+      "categoria_pluggy": "Credit Card Payment"
+    },
+    {
+      "id": "tx_12",
+      "conta_id": "acc_neon",
+      "banco": "Neon",
+      "data": "2026-12-17",
+      "descricao": "PIX CARTAO PICPAY",
+      "valor": -300.00,
+      "categoria_pluggy": "Transfer"
+    },
+    {
+      "id": "tx_13",
+      "conta_id": "acc_mp",
+      "banco": "Mercado Pago",
+      "data": "2026-12-18",
+      "descricao": "MERCADOLIVRE*FONE BLUETOOTH",
+      "valor": -189.90,
+      "categoria_pluggy": "Shopping"
+    },
+    {
+      "id": "tx_14",
+      "conta_id": "acc_santander",
+      "banco": "Santander",
+      "data": "2026-12-18",
+      "descricao": "COMPRA AMIGO LOJA X",
+      "valor": -950.00,
+      "categoria_pluggy": "Shopping"
+    }
+  ]
+}

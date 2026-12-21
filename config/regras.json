@@ -1,0 +1,141 @@
+{
+  "etiquetas": [
+    {
+      "nome": "Gastos Fixos",
+      "tipo": "fixo",
+      "teto_mensal": 500.00,
+      "palavras_chave": [
+        "academia",
+        "pratique",
+        "pratiqu*",
+        "smartfit",
+        "smart fit",
+        "gas",
+        "gás",
+        "aluguel",
+        "energia",
+        "cemig",
+        "agua",
+        "água",
+        "copasa",
+        "internet",
+        "vivo",
+        "claro",
+        "tim",
+        "spotify",
+        "icloud",
+        "apple.com/bill"
+      ]
+    },
+    {
+      "nome": "Alimentação",
+      "tipo": "variavel",
+      "teto_mensal": 600.00,
+      "palavras_chave": [
+        "ifood",
+        "ifd*",
+        "supermercado",
+        "atacarejo",
+        "mercado ",
+        "padaria",
+        "restaurante",
+        "lanchonete",
+        "acougue",
+        "açougue",
+        "hortifruti",
+        "pizza",
+        "hamburguer",
+        "hamburgueria",
+        "burguer",
+        "burger",
+        "steakhouse",
+        "acai",
+        "açaí",
+        "cafe",
+        "café",
+        "sona maria"
+      ]
+    },
+    {
+      "nome": "Transporte",
+      "tipo": "variavel",
+      "teto_mensal": 200.00,
+      "palavras_chave": [
+        "uber",
+        "99app",
+        "99pop",
+        "posto",
+        "combustivel",
+        "combustível",
+        "passagem",
+        "onibus",
+        "ônibus",
+        "autoonibus"
+      ]
+    },
+    {
+      "nome": "Saúde e Cuidados",
+      "tipo": "variavel",
+      "teto_mensal": 150.00,
+      "palavras_chave": [
+        "farmacia",
+        "farmácia",
+        "drogaria",
+        "drogasil",
+        "araujo",
+        "barbearia",
+        "salao",
+        "salão"
+      ]
+    },
+    {
+      "nome": "Lazer",
+      "tipo": "variavel",
+      "teto_mensal": 200.00,
+      "palavras_chave": [
+        "cinema",
+        "cine",
+        "bar ",
+        "cervejaria",
+        "ingresso",
+        "sympla",
+        "steam",
+        "netflix"
+      ]
+    },
+    {
+      "nome": "Mercado Livre",
+      "tipo": "variavel",
+      "teto_mensal": 300.00,
+      "palavras_chave": [
+        "mercadolivre",
+        "mercado livre",
+        "mp *"
+      ]
+    },
+    {
+      "nome": "Compras",
+      "tipo": "variavel",
+      "teto_mensal": 300.00,
+      "palavras_chave": [
+        "shein",
+        "shopee",
+        "amazon"
+      ]
+    }
+  ],
+  "fallback_categorias_pluggy": {
+    "Food": "Alimentação",
+    "Groceries": "Alimentação",
+    "Restaurants": "Alimentação",
+    "Transport": "Transporte",
+    "Healthcare": "Saúde e Cuidados",
+    "Pharmacy": "Saúde e Cuidados",
+    "Entertainment": "Lazer",
+    "Shopping": "Compras"
+  },
+  "limites_semaforo": {
+    "amarelo_percentual_comprometido": 75.0,
+    "vermelho_percentual_comprometido": 95.0
+  }
+}

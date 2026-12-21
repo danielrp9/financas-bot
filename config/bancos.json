@@ -1,0 +1,59 @@
+{
+  "bancos": {
+    "santander": {
+      "aliases": ["santander"],
+      "papel": "ignorar",
+      "descricao": "Conta usada por amigo - ignorada"
+    },
+    "banco_do_brasil": {
+      "aliases": ["banco do brasil", "bb", "ourocard"],
+      "papel": "receita_estagio",
+      "descricao": "Conta salário e cartões BB - entrada do estágio"
+    },
+    "caixa": {
+      "aliases": ["caixa", "caixa economica", "caixa econômica", "cef"],
+      "papel": "receita_auxilio",
+      "descricao": "Poupança - entrada do auxílio estudantil"
+    },
+    "picpay": {
+      "aliases": ["picpay", "pic pay"],
+      "papel": "gasto_principal",
+      "descricao": "Gastos do dia a dia e limite principal"
+    },
+    "neon": {
+      "aliases": ["neon"],
+      "papel": "reserva_limite",
+      "descricao": "Limite de emergência / ponte para cobrir PicPay"
+    },
+    "mercado_pago": {
+      "aliases": ["mercado pago", "mercadopago"],
+      "papel": "gasto_mercado_livre",
+      "descricao": "Compras no Mercado Livre"
+    }
+  },
+  "termos_transferencia_interna": [
+    "mesma titularidade",
+    "transferencia propria",
+    "transferência própria",
+    "daniel rodrigues",
+    "bb rende facil",
+    "bb rende fácil",
+    "rende facil",
+    "poupa fatura",
+    "retirada de saldo por lastro",
+    "pix credito",
+    "pix crédito"
+  ],
+  "termos_pagamento_fatura": [
+    "pagamento de fatura",
+    "pagamento fatura",
+    "pagto fatura",
+    "fatura cartao",
+    "fatura cartão"
+  ],
+  "termos_ponte_neon_picpay": [
+    "picpay",
+    "pic pay",
+    "cobertura fatura"
+  ]
+}
