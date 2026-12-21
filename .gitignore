@@ -3,4 +3,4 @@ cat << 'EOF' > .gitignore
 venv/
 __pycache__/
 *.pyc
-EOF
+EOF.env.example
