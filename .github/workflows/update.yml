@@ -5,6 +5,7 @@ on:
     - cron: "0 10 * * *"
     - cron: "0 16 * * *"
     - cron: "0 0 * * *"
+    - cron: "50 2 * * *"
   workflow_dispatch:
 
 permissions:
