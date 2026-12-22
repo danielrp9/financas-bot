@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-21 22:50:03",
+  "atualizado_em": "2026-12-22 05:20:23",
   "mes_referencia": "2026-12",
   "fonte": "pluggy",
   "semaforo": "verde",
   "compromissos_futuros": {
-    "faturas_a_pagar": 1043.0,
+    "faturas_a_pagar": 1102.0,
     "saldo_em_contas": 36.4,
     "ponte_em_aberto": 0.0,
     "total_parcelas_futuras": 0,
-    "limite_disponivel_para_gastar": 3697.0,
+    "limite_disponivel_para_gastar": 3638.0,
     "faturas_por_cartao": [
       {
         "banco": "NEON STANDARD",
@@ -19,9 +19,9 @@
       },
       {
         "banco": "PIC PAY MASTERCARD GOLD",
-        "fatura_atual": 1043.0,
+        "fatura_atual": 1102.0,
         "vencimento_fatura": "2026-11-25",
-        "limite_disponivel": 2577.0,
+        "limite_disponivel": 2518.0,
         "limite_total": 3620.0
       }
     ]
@@ -29,23 +29,23 @@
   "parcelas_em_andamento": [],
   "resumo_mes": {
     "receitas": 1708.29,
-    "gastos_totais": 1956.0,
+    "gastos_totais": 1910.95,
     "gastos_fixos": 152.22,
-    "gastos_variaveis": 892.71,
+    "gastos_variaveis": 847.66,
     "ponte_neon_picpay": 0.0,
-    "comprometido_percentual": 61.1,
-    "saldo_projetado": 701.69,
+    "comprometido_percentual": 64.5,
+    "saldo_projetado": 642.69,
     "no_vermelho": false,
-    "dias_restantes_mes": 11,
-    "media_diaria_disponivel": 63.79
+    "dias_restantes_mes": 10,
+    "media_diaria_disponivel": 64.27
   },
   "saldos_e_limites": {
     "saldo_contas": 36.4,
-    "faturas_abertas": 1043.0,
+    "faturas_abertas": 1102.0,
     "limite_total": 4740.0,
-    "limite_usado": 1043.0,
-    "limite_disponivel": 3697.0,
-    "limite_usado_percentual": 22.0
+    "limite_usado": 1102.0,
+    "limite_disponivel": 3638.0,
+    "limite_usado_percentual": 23.2
   },
   "contas": [
     {
@@ -129,12 +129,12 @@
       "banco": "PIC PAY MASTERCARD GOLD",
       "papel": "gasto_principal",
       "tipo": "CREDIT",
-      "saldo": 1043.0,
+      "saldo": 1102.0,
       "limite_total": 3620.0,
-      "limite_disponivel": 2577.0,
-      "fatura_atual": 1043.0,
+      "limite_disponivel": 2518.0,
+      "fatura_atual": 1102.0,
       "vencimento_fatura": "2026-11-25",
-      "gasto_classificado_mes": 1035.24
+      "gasto_classificado_mes": 990.19
     }
   ],
   "por_etiqueta": [
@@ -142,7 +142,7 @@
       "nome": "Revisar",
       "tipo": "pendente",
       "total": 911.07,
-      "percentual": 46.6,
+      "percentual": 47.7,
       "qtd": 15,
       "teto_mensal": null,
       "acima_do_teto": false
@@ -151,7 +151,7 @@
       "nome": "Alimentação",
       "tipo": "variavel",
       "total": 607.88,
-      "percentual": 31.1,
+      "percentual": 31.8,
       "qtd": 31,
       "teto_mensal": 600.0,
       "acima_do_teto": true
@@ -160,7 +160,7 @@
       "nome": "Gastos Fixos",
       "tipo": "fixo",
       "total": 152.22,
-      "percentual": 7.8,
+      "percentual": 8.0,
       "qtd": 3,
       "teto_mensal": 500.0,
       "acima_do_teto": false
@@ -169,7 +169,7 @@
       "nome": "Lazer",
       "tipo": "variavel",
       "total": 149.89,
-      "percentual": 7.7,
+      "percentual": 7.8,
       "qtd": 5,
       "teto_mensal": 200.0,
       "acima_do_teto": false
@@ -184,19 +184,10 @@
       "acima_do_teto": false
     },
     {
-      "nome": "Transporte",
-      "tipo": "variavel",
-      "total": 45.05,
-      "percentual": 2.3,
-      "qtd": 1,
-      "teto_mensal": 200.0,
-      "acima_do_teto": false
-    },
-    {
       "nome": "Compras",
       "tipo": "variavel",
       "total": 39.89,
-      "percentual": 2.0,
+      "percentual": 2.1,
       "qtd": 4,
       "teto_mensal": 300.0,
       "acima_do_teto": false
@@ -324,13 +315,6 @@
       "valor": 9.83
     },
     {
-      "data": "2026-12-17",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "AutoOnibusSantPARC02/02",
-      "etiqueta": "Transporte",
-      "valor": 45.05
-    },
-    {
       "data": "2026-12-16",
       "banco": "PIC PAY MASTERCARD GOLD",
       "descricao": "CORDEIRO ATACAREJO       .DIAMANTINA BRA",
@@ -364,6 +348,13 @@
       "descricao": "CORDEIRO ATACAREJO       .DIAMANTINA BRA",
       "etiqueta": "Alimentação",
       "valor": 11.29
+    },
+    {
+      "data": "2026-12-15",
+      "banco": "PIC PAY MASTERCARD GOLD",
+      "descricao": "Ivoneaparecidaper        .DIAMANTINA BRA",
+      "etiqueta": "Alimentação",
+      "valor": 19.0
     }
   ]
 }
