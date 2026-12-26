@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-25 21:03:35",
+  "atualizado_em": "2026-12-26 04:22:41",
   "mes_referencia": "2026-12",
   "fonte": "pluggy",
   "semaforo": "amarelo",
@@ -36,8 +36,8 @@
     "comprometido_percentual": 80.5,
     "saldo_projetado": 361.09,
     "no_vermelho": false,
-    "dias_restantes_mes": 7,
-    "media_diaria_disponivel": 51.58
+    "dias_restantes_mes": 6,
+    "media_diaria_disponivel": 60.18
   },
   "saldos_e_limites": {
     "saldo_contas": 28.4,
