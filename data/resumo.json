@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-27 20:18:59",
+  "atualizado_em": "2026-12-28 04:30:37",
   "mes_referencia": "2026-12",
   "fonte": "pluggy",
   "semaforo": "amarelo",
@@ -29,15 +29,15 @@
   "parcelas_em_andamento": [],
   "resumo_mes": {
     "receitas": 1708.29,
-    "gastos_totais": 2456.43,
+    "gastos_totais": 2496.43,
     "gastos_fixos": 152.22,
     "gastos_variaveis": 1135.19,
     "ponte_neon_picpay": 0.0,
     "comprometido_percentual": 80.5,
     "saldo_projetado": 361.09,
     "no_vermelho": false,
-    "dias_restantes_mes": 5,
-    "media_diaria_disponivel": 72.22
+    "dias_restantes_mes": 4,
+    "media_diaria_disponivel": 90.27
   },
   "saldos_e_limites": {
     "saldo_contas": 28.4,
@@ -123,7 +123,7 @@
       "limite_disponivel": 0.0,
       "fatura_atual": 0.0,
       "vencimento_fatura": null,
-      "gasto_classificado_mes": 1028.76
+      "gasto_classificado_mes": 1068.76
     },
     {
       "banco": "PIC PAY MASTERCARD GOLD",
@@ -141,9 +141,9 @@
     {
       "nome": "Revisar",
       "tipo": "pendente",
-      "total": 1169.02,
-      "percentual": 47.6,
-      "qtd": 22,
+      "total": 1209.02,
+      "percentual": 48.4,
+      "qtd": 23,
       "teto_mensal": null,
       "acima_do_teto": false
     },
@@ -151,7 +151,7 @@
       "nome": "Alimentação",
       "tipo": "variavel",
       "total": 807.41,
-      "percentual": 32.9,
+      "percentual": 32.3,
       "qtd": 44,
       "teto_mensal": 600.0,
       "acima_do_teto": true
@@ -160,7 +160,7 @@
       "nome": "Gastos Fixos",
       "tipo": "fixo",
       "total": 152.22,
-      "percentual": 6.2,
+      "percentual": 6.1,
       "qtd": 3,
       "teto_mensal": 500.0,
       "acima_do_teto": false
@@ -169,7 +169,7 @@
       "nome": "Lazer",
       "tipo": "variavel",
       "total": 149.89,
-      "percentual": 6.1,
+      "percentual": 6.0,
       "qtd": 5,
       "teto_mensal": 200.0,
       "acima_do_teto": false
@@ -178,7 +178,7 @@
       "nome": "Saúde e Cuidados",
       "tipo": "variavel",
       "total": 135.0,
-      "percentual": 5.5,
+      "percentual": 5.4,
       "qtd": 3,
       "teto_mensal": 150.0,
       "acima_do_teto": false
@@ -194,6 +194,12 @@
     }
   ],
   "a_revisar": [
+    {
+      "data": "2026-12-27",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PIX ENVIADO NIC. BR COM CARTAO",
+      "valor": 40.0
+    },
     {
       "data": "2026-12-23",
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
@@ -329,6 +335,13 @@
   ],
   "ultimos_gastos": [
     {
+      "data": "2026-12-27",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PIX ENVIADO NIC. BR COM CARTAO",
+      "etiqueta": "Revisar",
+      "valor": 40.0
+    },
+    {
       "data": "2026-12-23",
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
       "descricao": "PIX ENVIADO RABELLO CALCADOS CAPELINHA LTDA COM SALDO",
@@ -390,13 +403,6 @@
       "descricao": "WALDERCIO LAGES          .DIAMANTINA BRA",
       "etiqueta": "Revisar",
       "valor": 15.0
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "CORDEIRO ATACAREJO       .DIAMANTINA BRA",
-      "etiqueta": "Alimentação",
-      "valor": 2.18
     }
   ]
 }
