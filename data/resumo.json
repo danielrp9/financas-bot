@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-29 00:24:32",
+  "atualizado_em": "2026-12-29 05:44:11",
   "mes_referencia": "2026-12",
   "fonte": "pluggy",
   "semaforo": "amarelo",
   "compromissos_futuros": {
-    "faturas_a_pagar": 1375.6,
+    "faturas_a_pagar": 1422.6,
     "saldo_em_contas": 28.4,
     "ponte_em_aberto": 0.0,
     "total_parcelas_futuras": 0,
-    "limite_disponivel_para_gastar": 3364.4,
+    "limite_disponivel_para_gastar": 3317.4,
     "faturas_por_cartao": [
       {
         "banco": "NEON STANDARD",
@@ -19,9 +19,9 @@
       },
       {
         "banco": "PIC PAY MASTERCARD GOLD",
-        "fatura_atual": 1323.0,
+        "fatura_atual": 1370.0,
         "vencimento_fatura": "2026-11-25",
-        "limite_disponivel": 2297.0,
+        "limite_disponivel": 2250.0,
         "limite_total": 3620.0
       }
     ]
@@ -33,19 +33,19 @@
     "gastos_fixos": 152.22,
     "gastos_variaveis": 1135.19,
     "ponte_neon_picpay": 0.0,
-    "comprometido_percentual": 80.5,
-    "saldo_projetado": 361.09,
+    "comprometido_percentual": 83.3,
+    "saldo_projetado": 314.09,
     "no_vermelho": false,
     "dias_restantes_mes": 3,
-    "media_diaria_disponivel": 120.36
+    "media_diaria_disponivel": 104.7
   },
   "saldos_e_limites": {
     "saldo_contas": 28.4,
-    "faturas_abertas": 1375.6,
+    "faturas_abertas": 1422.6,
     "limite_total": 4740.0,
-    "limite_usado": 1375.6,
-    "limite_disponivel": 3364.4,
-    "limite_usado_percentual": 29.0
+    "limite_usado": 1422.6,
+    "limite_disponivel": 3317.4,
+    "limite_usado_percentual": 30.0
   },
   "contas": [
     {
@@ -129,10 +129,10 @@
       "banco": "PIC PAY MASTERCARD GOLD",
       "papel": "gasto_principal",
       "tipo": "CREDIT",
-      "saldo": 1323.0,
+      "saldo": 1370.0,
       "limite_total": 3620.0,
-      "limite_disponivel": 2297.0,
-      "fatura_atual": 1323.0,
+      "limite_disponivel": 2250.0,
+      "fatura_atual": 1370.0,
       "vencimento_fatura": "2026-11-25",
       "gasto_classificado_mes": 1427.67
     }
