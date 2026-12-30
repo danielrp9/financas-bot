@@ -1,20 +1,20 @@
 {
-  "atualizado_em": "2026-12-29 21:59:35",
+  "atualizado_em": "2026-12-30 04:44:46",
   "mes_referencia": "2026-12",
   "fonte": "pluggy",
   "semaforo": "amarelo",
   "compromissos_futuros": {
-    "faturas_a_pagar": 1422.6,
-    "saldo_em_contas": 28.4,
+    "faturas_a_pagar": 1479.84,
+    "saldo_em_contas": 11.4,
     "ponte_em_aberto": 0.0,
     "total_parcelas_futuras": 0,
-    "limite_disponivel_para_gastar": 3317.4,
+    "limite_disponivel_para_gastar": 3260.16,
     "faturas_por_cartao": [
       {
         "banco": "NEON STANDARD",
-        "fatura_atual": 52.6,
+        "fatura_atual": 109.84,
         "vencimento_fatura": "2026-12-05",
-        "limite_disponivel": 1067.4,
+        "limite_disponivel": 1010.16,
         "limite_total": 1120.0
       },
       {
@@ -29,23 +29,23 @@
   "parcelas_em_andamento": [],
   "resumo_mes": {
     "receitas": 1708.29,
-    "gastos_totais": 2496.43,
+    "gastos_totais": 2513.43,
     "gastos_fixos": 152.22,
-    "gastos_variaveis": 1135.19,
+    "gastos_variaveis": 1152.19,
     "ponte_neon_picpay": 0.0,
-    "comprometido_percentual": 83.3,
-    "saldo_projetado": 314.09,
+    "comprometido_percentual": 86.6,
+    "saldo_projetado": 239.85,
     "no_vermelho": false,
-    "dias_restantes_mes": 3,
-    "media_diaria_disponivel": 104.7
+    "dias_restantes_mes": 2,
+    "media_diaria_disponivel": 119.93
   },
   "saldos_e_limites": {
-    "saldo_contas": 28.4,
-    "faturas_abertas": 1422.6,
+    "saldo_contas": 11.4,
+    "faturas_abertas": 1479.84,
     "limite_total": 4740.0,
-    "limite_usado": 1422.6,
-    "limite_disponivel": 3317.4,
-    "limite_usado_percentual": 30.0
+    "limite_usado": 1479.84,
+    "limite_disponivel": 3260.16,
+    "limite_usado_percentual": 31.2
   },
   "contas": [
     {
@@ -107,10 +107,10 @@
       "banco": "NEON STANDARD",
       "papel": "reserva_limite",
       "tipo": "CREDIT",
-      "saldo": 52.6,
+      "saldo": 109.84,
       "limite_total": 1120.0,
-      "limite_disponivel": 1067.4,
-      "fatura_atual": 52.6,
+      "limite_disponivel": 1010.16,
+      "fatura_atual": 109.84,
       "vencimento_fatura": "2026-12-05",
       "gasto_classificado_mes": 0.0
     },
@@ -118,12 +118,12 @@
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
       "papel": "gasto_principal",
       "tipo": "BANK",
-      "saldo": 25.1,
+      "saldo": 8.1,
       "limite_total": 0.0,
       "limite_disponivel": 0.0,
       "fatura_atual": 0.0,
       "vencimento_fatura": null,
-      "gasto_classificado_mes": 1068.76
+      "gasto_classificado_mes": 1085.76
     },
     {
       "banco": "PIC PAY MASTERCARD GOLD",
@@ -142,7 +142,7 @@
       "nome": "Revisar",
       "tipo": "pendente",
       "total": 1209.02,
-      "percentual": 48.4,
+      "percentual": 48.1,
       "qtd": 23,
       "teto_mensal": null,
       "acima_do_teto": false
@@ -151,7 +151,7 @@
       "nome": "Alimentação",
       "tipo": "variavel",
       "total": 807.41,
-      "percentual": 32.3,
+      "percentual": 32.1,
       "qtd": 44,
       "teto_mensal": 600.0,
       "acima_do_teto": true
@@ -186,9 +186,9 @@
     {
       "nome": "Compras",
       "tipo": "variavel",
-      "total": 42.89,
-      "percentual": 1.7,
-      "qtd": 5,
+      "total": 59.89,
+      "percentual": 2.4,
+      "qtd": 7,
       "teto_mensal": 300.0,
       "acima_do_teto": false
     }
@@ -335,6 +335,20 @@
   ],
   "ultimos_gastos": [
     {
+      "data": "2026-12-29",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PicPay Card Débito - Ordalia de Sousa Itamarandiba Bra",
+      "etiqueta": "Compras",
+      "valor": 10.0
+    },
+    {
+      "data": "2026-12-29",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PicPay Card Débito - Ordalia de Sousa Itamarandiba Bra",
+      "etiqueta": "Compras",
+      "valor": 7.0
+    },
+    {
       "data": "2026-12-27",
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
       "descricao": "PIX ENVIADO NIC. BR COM CARTAO",
@@ -389,20 +403,6 @@
       "descricao": "Alves                    .ITAMARANDI BRA",
       "etiqueta": "Alimentação",
       "valor": 7.98
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "etiqueta": "Revisar",
-      "valor": 42.2
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "WALDERCIO LAGES          .DIAMANTINA BRA",
-      "etiqueta": "Revisar",
-      "valor": 15.0
     }
   ]
 }
