@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2026-12-31 21:41:06",
-  "mes_referencia": "2026-12",
+  "atualizado_em": "2027-01-01 05:07:06",
+  "mes_referencia": "2027-01",
   "fonte": "pluggy",
   "semaforo": "vermelho",
   "compromissos_futuros": {
-    "faturas_a_pagar": 1730.54,
-    "saldo_em_contas": 11.4,
+    "faturas_a_pagar": 1817.54,
+    "saldo_em_contas": 22.9,
     "ponte_em_aberto": 0.0,
     "total_parcelas_futuras": 0,
-    "limite_disponivel_para_gastar": 3009.46,
+    "limite_disponivel_para_gastar": 2922.46,
     "faturas_por_cartao": [
       {
         "banco": "NEON STANDARD",
@@ -19,33 +19,33 @@
       },
       {
         "banco": "PIC PAY MASTERCARD GOLD",
-        "fatura_atual": 1438.0,
+        "fatura_atual": 1525.0,
         "vencimento_fatura": "2027-01-05",
-        "limite_disponivel": 2182.0,
+        "limite_disponivel": 2095.0,
         "limite_total": 3620.0
       }
     ]
   },
   "parcelas_em_andamento": [],
   "resumo_mes": {
-    "receitas": 1708.29,
-    "gastos_totais": 2576.18,
-    "gastos_fixos": 152.22,
-    "gastos_variaveis": 1197.24,
+    "receitas": 0.0,
+    "gastos_totais": 4.5,
+    "gastos_fixos": 0.0,
+    "gastos_variaveis": 4.5,
     "ponte_neon_picpay": 0.0,
-    "comprometido_percentual": 101.3,
-    "saldo_projetado": -10.85,
+    "comprometido_percentual": 100.0,
+    "saldo_projetado": -1794.64,
     "no_vermelho": true,
-    "dias_restantes_mes": 1,
+    "dias_restantes_mes": 31,
     "media_diaria_disponivel": 0.0
   },
   "saldos_e_limites": {
-    "saldo_contas": 11.4,
-    "faturas_abertas": 1730.54,
+    "saldo_contas": 22.9,
+    "faturas_abertas": 1817.54,
     "limite_total": 4740.0,
-    "limite_usado": 1730.54,
-    "limite_disponivel": 3009.46,
-    "limite_usado_percentual": 36.5
+    "limite_usado": 1817.54,
+    "limite_disponivel": 2922.46,
+    "limite_usado_percentual": 38.3
   },
   "contas": [
     {
@@ -118,300 +118,44 @@
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
       "papel": "gasto_principal",
       "tipo": "BANK",
-      "saldo": 8.1,
+      "saldo": 19.6,
       "limite_total": 0.0,
       "limite_disponivel": 0.0,
       "fatura_atual": 0.0,
       "vencimento_fatura": null,
-      "gasto_classificado_mes": 1085.76
+      "gasto_classificado_mes": 4.5
     },
     {
       "banco": "PIC PAY MASTERCARD GOLD",
       "papel": "gasto_principal",
       "tipo": "CREDIT",
-      "saldo": 1438.0,
+      "saldo": 1525.0,
       "limite_total": 3620.0,
-      "limite_disponivel": 2182.0,
-      "fatura_atual": 1438.0,
+      "limite_disponivel": 2095.0,
+      "fatura_atual": 1525.0,
       "vencimento_fatura": "2027-01-05",
-      "gasto_classificado_mes": 1490.42
+      "gasto_classificado_mes": 0.0
     }
   ],
   "por_etiqueta": [
     {
-      "nome": "Revisar",
-      "tipo": "pendente",
-      "total": 1226.72,
-      "percentual": 47.6,
-      "qtd": 23,
-      "teto_mensal": null,
-      "acima_do_teto": false
-    },
-    {
-      "nome": "Alimentação",
-      "tipo": "variavel",
-      "total": 807.41,
-      "percentual": 31.3,
-      "qtd": 44,
-      "teto_mensal": 600.0,
-      "acima_do_teto": true
-    },
-    {
-      "nome": "Gastos Fixos",
-      "tipo": "fixo",
-      "total": 152.22,
-      "percentual": 5.9,
-      "qtd": 3,
-      "teto_mensal": 500.0,
-      "acima_do_teto": false
-    },
-    {
-      "nome": "Lazer",
-      "tipo": "variavel",
-      "total": 149.89,
-      "percentual": 5.8,
-      "qtd": 5,
-      "teto_mensal": 200.0,
-      "acima_do_teto": false
-    },
-    {
-      "nome": "Saúde e Cuidados",
-      "tipo": "variavel",
-      "total": 135.0,
-      "percentual": 5.2,
-      "qtd": 3,
-      "teto_mensal": 150.0,
-      "acima_do_teto": false
-    },
-    {
       "nome": "Compras",
       "tipo": "variavel",
-      "total": 59.89,
-      "percentual": 2.3,
-      "qtd": 7,
+      "total": 4.5,
+      "percentual": 100.0,
+      "qtd": 1,
       "teto_mensal": 300.0,
       "acima_do_teto": false
-    },
-    {
-      "nome": "Transporte",
-      "tipo": "variavel",
-      "total": 45.05,
-      "percentual": 1.7,
-      "qtd": 1,
-      "teto_mensal": 200.0,
-      "acima_do_teto": false
     }
   ],
-  "a_revisar": [
-    {
-      "data": "2026-12-27",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO NIC. BR COM CARTAO",
-      "valor": 40.0
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO RABELLO CALCADOS CAPELINHA LTDA COM SALDO",
-      "valor": 5.0
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO RABELLO CALCADOS CAPELINHA LTDA COM CARTAO",
-      "valor": 60.0
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO BERNARDO ROCHA SILVA COM CARTAO",
-      "valor": 40.0
-    },
-    {
-      "data": "2026-12-20",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO RICARDO SILVA CRUZ COM SALDO",
-      "valor": 15.71
-    },
-    {
-      "data": "2026-12-15",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO MAELSON RODRIGUES PEREIRA COM SALDO",
-      "valor": 700.0
-    },
-    {
-      "data": "2026-12-13",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO REINALDO CONSTANTINO DA ROCHA JUNIOR COM CARTAO",
-      "valor": 25.0
-    },
-    {
-      "data": "2026-12-11",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO DANIEL MARQUES FERNANDES COM SALDO",
-      "valor": 18.99
-    },
-    {
-      "data": "2026-12-10",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO THAIS DANIELA DA SILVA ROSA COM SALDO",
-      "valor": 7.5
-    },
-    {
-      "data": "2026-12-04",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO STEFANIR EMANUELE PEREIRA CAMPOS COM SALDO",
-      "valor": 10.0
-    },
-    {
-      "data": "2026-12-02",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO CLAUDIMIR JOSE VELOSO JUNIOR COM SALDO",
-      "valor": 16.7
-    },
-    {
-      "data": "2026-12-01",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO LETICIA FERREIRA DE OLIVEIRA COM SALDO",
-      "valor": 3.6
-    },
-    {
-      "data": "2026-12-27",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "valor": 47.18
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "valor": 70.76
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "valor": 42.2
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "WALDERCIO LAGES          .DIAMANTINA BRA",
-      "valor": 15.0
-    },
-    {
-      "data": "2026-12-21",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "RECARGAPAY*ARICLENIO V   .Diamantina BRA",
-      "valor": 24.99
-    },
-    {
-      "data": "2026-12-17",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "RECARGAPAY*ARICLENIO V   .Diamantina BRA",
-      "valor": 25.0
-    },
-    {
-      "data": "2026-12-13",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "valor": 21.09
-    },
-    {
-      "data": "2026-12-13",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "SAGUI                    .DIAMANTINA BRA",
-      "valor": 6.0
-    },
-    {
-      "data": "2026-12-13",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "SAGUI                    .DIAMANTINA BRA",
-      "valor": 6.0
-    },
-    {
-      "data": "2026-12-12",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "FINANCIAL                .DIAMANTINA BRA",
-      "valor": 22.0
-    },
-    {
-      "data": "2026-12-10",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "62229916Diego            .CONTAGEM   BRA",
-      "valor": 4.0
-    }
-  ],
+  "a_revisar": [],
   "ultimos_gastos": [
     {
-      "data": "2026-12-29",
+      "data": "2027-01-01",
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PicPay Card Débito - Ordalia de Sousa Itamarandiba Bra",
+      "descricao": "PicPay Card Débito - Lilianeaparecidac Diamantina Bra",
       "etiqueta": "Compras",
-      "valor": 10.0
-    },
-    {
-      "data": "2026-12-29",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PicPay Card Débito - Ordalia de Sousa Itamarandiba Bra",
-      "etiqueta": "Compras",
-      "valor": 7.0
-    },
-    {
-      "data": "2026-12-27",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO NIC. BR COM CARTAO",
-      "etiqueta": "Revisar",
-      "valor": 40.0
-    },
-    {
-      "data": "2026-12-27",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "etiqueta": "Revisar",
-      "valor": 47.18
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO RABELLO CALCADOS CAPELINHA LTDA COM SALDO",
-      "etiqueta": "Revisar",
-      "valor": 5.0
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO RABELLO CALCADOS CAPELINHA LTDA COM CARTAO",
-      "etiqueta": "Revisar",
-      "valor": 60.0
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "DANIEL RODRIG",
-      "etiqueta": "Revisar",
-      "valor": 70.76
-    },
-    {
-      "data": "2026-12-23",
-      "banco": "PIC PAY MASTERCARD GOLD",
-      "descricao": "ANTONIO MARCOS VIEIRA    .ITAMARANDI BRA",
-      "etiqueta": "Alimentação",
-      "valor": 35.0
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PicPay Card Débito - Ordalia de Sousa Itamarandiba Bra",
-      "etiqueta": "Compras",
-      "valor": 3.0
-    },
-    {
-      "data": "2026-12-22",
-      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
-      "descricao": "PIX ENVIADO BERNARDO ROCHA SILVA COM CARTAO",
-      "etiqueta": "Revisar",
-      "valor": 40.0
+      "valor": 4.5
     }
   ]
 }
