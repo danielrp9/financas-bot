@@ -1,14 +1,14 @@
 {
-  "atualizado_em": "2027-01-01 21:56:04",
+  "atualizado_em": "2027-01-02 04:39:31",
   "mes_referencia": "2027-01",
   "fonte": "pluggy",
   "semaforo": "vermelho",
   "compromissos_futuros": {
-    "faturas_a_pagar": 1817.54,
-    "saldo_em_contas": 22.9,
+    "faturas_a_pagar": 1844.54,
+    "saldo_em_contas": 5.4,
     "ponte_em_aberto": 0.0,
-    "total_parcelas_futuras": 0,
-    "limite_disponivel_para_gastar": 2922.46,
+    "total_parcelas_futuras": 60.9,
+    "limite_disponivel_para_gastar": 2895.46,
     "faturas_por_cartao": [
       {
         "banco": "NEON STANDARD",
@@ -19,33 +19,44 @@
       },
       {
         "banco": "PIC PAY MASTERCARD GOLD",
-        "fatura_atual": 1525.0,
+        "fatura_atual": 1552.0,
         "vencimento_fatura": "2027-01-05",
-        "limite_disponivel": 2095.0,
+        "limite_disponivel": 2068.0,
         "limite_total": 3620.0
       }
     ]
   },
-  "parcelas_em_andamento": [],
+  "parcelas_em_andamento": [
+    {
+      "data": "2026-12-30",
+      "banco": "NEON STANDARD",
+      "descricao": "EBN*TIKTOK SH SAO PAULO BR 2/3",
+      "parcela_atual": 2,
+      "total_parcelas": 3,
+      "parcelas_restantes": 1,
+      "valor_parcela": 60.9,
+      "total_futuro": 60.9
+    }
+  ],
   "resumo_mes": {
     "receitas": 0.0,
-    "gastos_totais": 4.5,
+    "gastos_totais": 32.0,
     "gastos_fixos": 0.0,
-    "gastos_variaveis": 4.5,
+    "gastos_variaveis": 22.5,
     "ponte_neon_picpay": 0.0,
     "comprometido_percentual": 100.0,
-    "saldo_projetado": -1794.64,
+    "saldo_projetado": -1839.14,
     "no_vermelho": true,
-    "dias_restantes_mes": 31,
+    "dias_restantes_mes": 30,
     "media_diaria_disponivel": 0.0
   },
   "saldos_e_limites": {
-    "saldo_contas": 22.9,
-    "faturas_abertas": 1817.54,
+    "saldo_contas": 5.4,
+    "faturas_abertas": 1844.54,
     "limite_total": 4740.0,
-    "limite_usado": 1817.54,
-    "limite_disponivel": 2922.46,
-    "limite_usado_percentual": 38.3
+    "limite_usado": 1844.54,
+    "limite_disponivel": 2895.46,
+    "limite_usado_percentual": 38.9
   },
   "contas": [
     {
@@ -118,21 +129,21 @@
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
       "papel": "gasto_principal",
       "tipo": "BANK",
-      "saldo": 19.6,
+      "saldo": 2.1,
       "limite_total": 0.0,
       "limite_disponivel": 0.0,
       "fatura_atual": 0.0,
       "vencimento_fatura": null,
-      "gasto_classificado_mes": 4.5
+      "gasto_classificado_mes": 32.0
     },
     {
       "banco": "PIC PAY MASTERCARD GOLD",
       "papel": "gasto_principal",
       "tipo": "CREDIT",
-      "saldo": 1525.0,
+      "saldo": 1552.0,
       "limite_total": 3620.0,
-      "limite_disponivel": 2095.0,
-      "fatura_atual": 1525.0,
+      "limite_disponivel": 2068.0,
+      "fatura_atual": 1552.0,
       "vencimento_fatura": "2027-01-05",
       "gasto_classificado_mes": 0.0
     }
@@ -141,15 +152,45 @@
     {
       "nome": "Compras",
       "tipo": "variavel",
-      "total": 4.5,
-      "percentual": 100.0,
-      "qtd": 1,
+      "total": 22.5,
+      "percentual": 70.3,
+      "qtd": 2,
       "teto_mensal": 300.0,
+      "acima_do_teto": false
+    },
+    {
+      "nome": "Revisar",
+      "tipo": "pendente",
+      "total": 9.5,
+      "percentual": 29.7,
+      "qtd": 1,
+      "teto_mensal": null,
       "acima_do_teto": false
     }
   ],
-  "a_revisar": [],
+  "a_revisar": [
+    {
+      "data": "2027-01-01",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PIX ENVIADO HONIEL HAMILTON DE SOUZA COM SALDO",
+      "valor": 9.5
+    }
+  ],
   "ultimos_gastos": [
+    {
+      "data": "2027-01-01",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PIX ENVIADO HONIEL HAMILTON DE SOUZA COM SALDO",
+      "etiqueta": "Revisar",
+      "valor": 9.5
+    },
+    {
+      "data": "2027-01-01",
+      "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
+      "descricao": "PicPay Card Débito - Lilianeaparecidac Diamantina Bra",
+      "etiqueta": "Compras",
+      "valor": 18.0
+    },
     {
       "data": "2027-01-01",
       "banco": "PICPAY INSTITUIÇÃO DE PAGAMENTO S.A",
